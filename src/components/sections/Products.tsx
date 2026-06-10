@@ -73,7 +73,7 @@ export default function Products() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#1A6FD4] text-white px-6 py-3 rounded-lg font-display font-bold text-sm hover:bg-[#1560BF] hover:-translate-y-0.5 transition-all no-underline"
               >
-                Open Dime-Depot
+                See more about Dime-Depot
               </a>
             </div>
           </div>
